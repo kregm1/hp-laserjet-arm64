@@ -1,0 +1,163 @@
+{
+  "version": "1.1.0",
+  "models": [
+    {
+      "id": "P1102",
+      "family": "p1100",
+      "products": [
+        "HP LaserJet Professional P1102"
+      ],
+      "transports": [
+        "usb"
+      ],
+      "verified_here": true,
+      "reported_upstream": true
+    },
+    {
+      "id": "P1104",
+      "family": "p1100",
+      "products": [
+        "HP LaserJet Professional P1104"
+      ],
+      "transports": [
+        "usb"
+      ],
+      "verified_here": false,
+      "reported_upstream": false
+    },
+    {
+      "id": "P1106",
+      "family": "p1100",
+      "products": [
+        "HP LaserJet Professional P1106"
+      ],
+      "transports": [
+        "usb"
+      ],
+      "verified_here": false,
+      "reported_upstream": false
+    },
+    {
+      "id": "P1107",
+      "family": "p1100",
+      "products": [
+        "HP LaserJet Professional P1107"
+      ],
+      "transports": [
+        "usb"
+      ],
+      "verified_here": false,
+      "reported_upstream": false
+    },
+    {
+      "id": "P1108",
+      "family": "p1100",
+      "products": [
+        "HP LaserJet Professional P1108"
+      ],
+      "transports": [
+        "usb"
+      ],
+      "verified_here": false,
+      "reported_upstream": false
+    },
+    {
+      "id": "P1109",
+      "family": "p1100",
+      "products": [
+        "HP LaserJet Professional P1109"
+      ],
+      "transports": [
+        "usb"
+      ],
+      "verified_here": false,
+      "reported_upstream": true
+    },
+    {
+      "id": "P1102w",
+      "family": "p1100w",
+      "products": [
+        "HP LaserJet Professional P1102w",
+        "HP LaserJet Professional P 1102w"
+      ],
+      "transports": [
+        "usb",
+        "socket"
+      ],
+      "verified_here": false,
+      "reported_upstream": false
+    },
+    {
+      "id": "P1104w",
+      "family": "p1100w",
+      "products": [
+        "HP LaserJet Professional P1104w"
+      ],
+      "transports": [
+        "usb",
+        "socket"
+      ],
+      "verified_here": false,
+      "reported_upstream": false
+    },
+    {
+      "id": "P1106w",
+      "family": "p1100w",
+      "products": [
+        "HP LaserJet Professional P1106w"
+      ],
+      "transports": [
+        "usb",
+        "socket"
+      ],
+      "verified_here": false,
+      "reported_upstream": false
+    },
+    {
+      "id": "P1107w",
+      "family": "p1100w",
+      "products": [
+        "HP LaserJet Professional P1107w"
+      ],
+      "transports": [
+        "usb",
+        "socket"
+      ],
+      "verified_here": false,
+      "reported_upstream": false
+    },
+    {
+      "id": "P1108w",
+      "family": "p1100w",
+      "products": [
+        "HP LaserJet Professional P1108w"
+      ],
+      "transports": [
+        "usb",
+        "socket"
+      ],
+      "verified_here": false,
+      "reported_upstream": false
+    },
+    {
+      "id": "P1109w",
+      "family": "p1100w",
+      "products": [
+        "HP LaserJet Professional P1109w"
+      ],
+      "transports": [
+        "usb",
+        "socket"
+      ],
+      "verified_here": false,
+      "reported_upstream": true
+    }
+  ],
+  "excluded": [
+    "P1566",
+    "P1606dn",
+    "LaserJet 1000/1005/1018/1020",
+    "P1005/P1006/P1007/P1008/P1505",
+    "MFP/scanning"
+  ]
+}

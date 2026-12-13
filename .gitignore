@@ -1,0 +1,35 @@
+# Private local production build and downloaded HP inputs
+/build/
+/dist/
+/hp/
+/tmp/
+/.cache/
+*.pkg
+*.dmg
+*.bin
+*.icns
+*.ppd
+*.ppd.gz
+screens.h
+
+# Captured printer streams and locally compiled programs
+*.ras
+*.ras.gz
+*.zjs
+*.o
+*.dylib
+rastertop1102
+rastertohp
+rastool
+
+# Local Python/macOS metadata and credentials
+__pycache__/
+*.py[cod]
+.DS_Store
+._*
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx

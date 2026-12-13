@@ -1,0 +1,25 @@
+#!/bin/sh
+set -eu
+DIR=/Library/Printers/HPHostBasedArm64
+PPDS=/Library/Printers/PPDs/Contents/Resources
+/bin/mkdir -p "$PPDS"
+count=0
+while IFS="$(printf '\t')" read -r model ppd network; do
+    case "$ppd" in HP-P*-ARM64.ppd.gz) ;; *) echo 'Invalid model map.' >&2; exit 1 ;; esac
+    case "$ppd" in */*|*..*) echo 'Invalid PPD filename.' >&2; exit 1 ;; esac
+    /usr/bin/install -o root -g wheel -m 644 "$DIR/ppds/$ppd" "$PPDS/$ppd"
+    count=$((count + 1))
+done < "$DIR/model-map.tsv"
+[ "$count" -gt 0 ] || { echo 'No model descriptions installed.' >&2; exit 1; }
+set +e
+"$DIR/configure-printer.sh" > "$DIR/setup-status.txt" 2>&1
+rc=$?
+set -e
+/bin/chmod 644 "$DIR/setup-status.txt"
+/bin/cat "$DIR/setup-status.txt"
+case "$rc" in
+    0) ;;
+    2) echo 'Driver installation completed. Connect a supported printer to configure it.' ;;
+    *) echo 'Driver files are installed; automatic queue setup needs attention. See setup-status.txt and the README.' ;;
+esac
+exit 0

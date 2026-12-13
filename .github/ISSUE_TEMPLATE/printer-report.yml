@@ -1,0 +1,85 @@
+name: Printer report
+description: Report a physical printing result or a build/configuration problem.
+title: "[Printer report] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Reports help distinguish model configuration from verified hardware compatibility.
+        Include a physical print result when available. Remove printer serial numbers and private network addresses from logs.
+  - type: dropdown
+    id: model
+    attributes:
+      label: Printer model
+      options:
+        - P1102
+        - P1104
+        - P1106
+        - P1107
+        - P1108
+        - P1109
+        - P1102w
+        - P1104w
+        - P1106w
+        - P1107w
+        - P1108w
+        - P1109w
+        - Other (not currently supported)
+    validations:
+      required: true
+  - type: input
+    id: build
+    attributes:
+      label: Project version or commit
+      placeholder: "1.1.0 or commit hash"
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version
+      description: "Output of sw_vers -productVersion."
+      placeholder: "15.4.1"
+    validations:
+      required: true
+  - type: input
+    id: chip
+    attributes:
+      label: Apple chip and process architecture
+      description: "For example: Apple M4, uname -m = arm64."
+    validations:
+      required: true
+  - type: dropdown
+    id: connection
+    attributes:
+      label: Connection
+      options:
+        - USB
+        - Network socket (TCP port 9100)
+        - Other (describe below)
+    validations:
+      required: true
+  - type: dropdown
+    id: result
+    attributes:
+      label: Result
+      options:
+        - Physical page printed correctly
+        - Physical page printed with defects
+        - No physical page printed
+        - Build or installation failed
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Steps and printer behavior
+      description: Include options used, paper size, number of pages, lights/status and the visible print result. For an unlisted model, give its exact name.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant errors
+      description: Paste build or queue errors with serial numbers and private addresses removed.
+      render: text
